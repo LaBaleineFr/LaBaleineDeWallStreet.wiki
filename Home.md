@@ -4,7 +4,7 @@ lol
 
 import : 
 
-import requests
-import discord
-import matplotlib
-import pandas
+requests | 
+discord | 
+matplotlib | 
+pandas
